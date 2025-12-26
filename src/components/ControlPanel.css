@@ -1,0 +1,120 @@
+.control-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 320px;
+}
+
+.status-warning {
+  background-color: #fff3cd;
+  color: #ff8c00;
+  padding: 0.875rem 1.25rem;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-align: center;
+  border-left: 4px solid #ff8c00;
+  animation: slideIn 0.3s ease-out;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.action-button {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.new-game-button {
+  background: linear-gradient(135deg, #4dd0e1 0%, #26c6da 100%);
+  color: #000;
+}
+
+.new-game-button:hover {
+  background: linear-gradient(135deg, #26c6da 0%, #00bcd4 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(77, 208, 225, 0.4);
+}
+
+.solve-button {
+  background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%);
+  color: #000;
+}
+
+.solve-button:hover {
+  background: linear-gradient(135deg, #4caf50 0%, #43a047 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(76, 175, 80, 0.4);
+}
+
+.action-button:active {
+  transform: translateY(0);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .control-panel {
+    min-width: 280px;
+  }
+
+  .action-button {
+    padding: 0.875rem 1.25rem;
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .control-panel {
+    min-width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .action-buttons {
+    gap: 0.875rem;
+  }
+
+  .action-button {
+    padding: 0.875rem 1rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .control-panel {
+    gap: 1.25rem;
+  }
+
+  .status-warning {
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .action-buttons {
+    gap: 0.75rem;
+  }
+
+  .action-button {
+    padding: 0.75rem 0.875rem;
+    font-size: 0.9rem;
+  }
+}

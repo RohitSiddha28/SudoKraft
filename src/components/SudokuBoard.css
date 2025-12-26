@@ -1,0 +1,33 @@
+.sudoku-board {
+  display: inline-block;
+  background-color: transparent;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  justify-items: center;
+}
+
+.sudoku-row {
+  display: flex;
+}
+
+@media screen and (max-width: 1024px) {
+  .sudoku-board {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .sudoku-board {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .sudoku-board {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans",
+    "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #5b7fef 0%, #4a6dd8 100%);
+  padding: 1.5rem;
+  box-shadow: 0 4px 12px rgba(91, 127, 239, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.app-header h1 {
+  color: white;
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  gap: 3rem;
+  padding: 3rem 2rem;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.game-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.status-messages {
+  min-height: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.status-error,
+.status-success {
+  padding: 0.875rem 1.25rem;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  animation: slideIn 0.3s ease-out;
+}
+
+.status-error {
+  background-color: #fee;
+  color: #d32f2f;
+  border-left: 4px solid #d32f2f;
+}
+
+.status-success {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  border-left: 4px solid #2e7d32;
+}
+
+.status-keyboard-error {
+  padding: 0.875rem 1.25rem;
+  border-radius: 8px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  background-color: #ffe0e0;
+  color: #c62828;
+  border-left: 4px solid #c62828;
+  animation: slideIn 0.3s ease-out;
+}
+
+.error-icon,
+.success-icon {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.github-link {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 56px;
+  height: 56px;
+  background-color: #24292e;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 50;
+}
+
+.github-link:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .app-main {
+    gap: 2rem;
+    padding: 2rem 1.5rem;
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .github-link {
+    width: 48px;
+    height: 48px;
+    bottom: 1.5rem;
+    right: 1.5rem;
+  }
+
+  .github-link svg {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .app-main {
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1.5rem 1rem;
+  }
+
+  .app-header {
+    padding: 1rem;
+  }
+
+  .app-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .game-section {
+    width: 100%;
+  }
+
+  .status-error,
+  .status-success {
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .status-keyboard-error {
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .github-link {
+    width: 44px;
+    height: 44px;
+    bottom: 1rem;
+    right: 1rem;
+  }
+
+  .github-link svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .app-main {
+    padding: 1rem 0.75rem;
+    gap: 1.5rem;
+  }
+
+  .status-messages {
+    min-height: 50px;
+  }
+
+  .status-error,
+  .status-success {
+    font-size: 0.9rem;
+    padding: 0.625rem 0.875rem;
+  }
+
+  .status-keyboard-error {
+    font-size: 0.9rem;
+    padding: 0.625rem 0.875rem;
+  }
+}
