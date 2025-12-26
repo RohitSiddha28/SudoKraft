@@ -1,16 +1,57 @@
-# React + Vite
+# 🧩 SudoKraft — Sudoku Solver (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SudoKraft is a web-based **Sudoku Solver and Player** built using **React**.  
+It allows users to interactively solve Sudoku puzzles and automatically solve them using a **backtracking algorithm**.
 
-Currently, two official plugins are available:
+This project focuses on **clean state management, component-based architecture, and algorithmic correctness**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🎯 Interactive 9×9 Sudoku board
+- 🔒 Fixed cells (original puzzle values cannot be edited)
+- 🎨 Selected cell highlighting
+- 🔢 Number pad (1–9) with erase option
+- ♻️ Immutable state updates
+- 🧠 Solver using **backtracking (DFS)**
+- 🧱 Modular React components with separate CSS
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React (Vite)
+- **Language:** JavaScript (ES6+)
+- **Styling:** CSS
+- **Algorithm:** Backtracking (Depth-First Search)
+- **Version Control:** Git & GitHub
+
+---
+
+
+## 🧠 How the Solver Works
+
+The Sudoku solver uses a **backtracking algorithm**:
+
+1. Find the first empty cell
+2. Try numbers from 1 to 9
+3. Check if the number is valid:
+   - Not repeated in the row
+   - Not repeated in the column
+   - Not repeated in the 3×3 subgrid
+4. If valid, place the number and recurse
+5. If a contradiction occurs, backtrack
+
+This guarantees a correct solution if one exists.
+
+---
+
+## 🔮 Future Improvements
+
+1. Animated step-by-step solving
+2. Difficulty selection (Easy / Medium / Hard)
+3. Keyboard input support
+4. Error highlighting for invalid moves
+5. Responsive mobile layout
+6. Puzzle generator
